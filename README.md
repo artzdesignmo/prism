@@ -1,4 +1,4 @@
-# Prism Mo — Split the light.
+# Prism — Split the light.
 
 A pocket optics lab. A white beam hits a glass prism and fans into a real rainbow — every ray traced live with Snell's law and Cauchy dispersion, so violet genuinely bends more than red. Drag the prism, spin it, tilt the beam until the light can't escape and reflects inside the glass: total internal reflection, the trick inside fibre-optic cables. Or upload your own picture — its silhouette becomes a piece of glass, and the shape itself decides how the light bends. No account, no server: your bench and your pictures never leave the browser.
 
