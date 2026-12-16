@@ -4,7 +4,7 @@ A pocket optics lab. A white beam hits a glass prism and fans into a real rainbo
 
 **▶ Live demo: https://openx-mo.vercel.app/prism-mo/**
 
-![Prism Mo: a heart-shaped piece of glass splitting a white beam into a spectrum](screenshot.png)
+![Prism: a heart-shaped piece of glass splitting a white beam into a spectrum](screenshot.png)
 
 ## Features
 
